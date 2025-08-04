@@ -1,0 +1,26 @@
+.container{
+    padding: 0;
+    margin: 0;
+    background : linear-gradient(135deg,#71b7e6,#9b59b6);
+}
+
+
+
+.ng-invalid.ng-touched,
+.ng-invalid.ng-dirty{
+    border-color : red
+}
+
+.passButton{
+    position: relative;
+}
+
+.eye{
+    position: relative;
+    width: 70px;
+    top:-40px;
+    margin-top: 5px;
+    border-color: transparent;
+    background-color: #fff;
+    margin-left: 460px;
+}
